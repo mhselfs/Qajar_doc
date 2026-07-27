@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #bdbdbd7a;
+}
+
+.header {
+    background-color: #1e3c72;
+    padding: 1rem 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    box-shadow: 0 4px 6px #0000001a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header span {
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.title {
+    color: #fff;
+    font-size: 1.5rem;
+    text-align: center;
+    padding-right: 2rem;
+}
+
+.title .span {
+    color: #ffd700;
+    font-size: 1.5rem;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+}
+
+.nav-links li a:hover {
+    background-color: #ffffff33;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background-color: #fff;
+    border-radius: 3px;
+}
+
+
+.hero {
+    margin: 0rem 2rem;
+    padding: 2rem;
+    border-radius: 1rem;
+    border: 1px solid gray;
+    background-color: white;
+
+}
+
+.hero-title-box {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.hero-version-tag {
+    background-color: rgb(176, 118, 9);
+    color: white;
+    padding: 0.2rem 0.5rem;
+
+    border-radius: 1rem;
+}
+
+.hero-title {
+    padding: 2rem;
+}
+
+.hero-line {
+    border-top: 1px dashed gray;
+    width: 90%;
+    align-items: center;
+}
+
+.hero-text {
+    padding: 2rem;
+}
+
+/* Body section */
+.body-section {
+    width: 100%;
+    margin: 2rem auto;
+    padding: 2rem 4rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+/* Filter section */
+.filer-section {
+    display: flex;
+    position: sticky;
+    flex-direction: column;
+    width: 20%;
+    background-color: #ffffff;
+    border: 1px solid gray;
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 2px 8px #0000000f;
+    position: sticky;
+    top: 5rem;
+}
+
+.filter-title {
+    display: stick;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: black;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid #b8860b;
+}
+
+form {
+    padding: 0rem 0rem 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+form input {
+    outline: none;
+    padding: 0.5rem 0.25rem;
+    border: 1px solid gray;
+    border-radius: 0.5rem;
+
+}
+
+form> label {
+    margin: 2rem 0rem 0.5rem 0rem;
+    font-style: bold;
+    font-size: 1rem;
+
+}
+
+form input:focus {
+    outline: none;
+}
+
+
+
+
+/* Product section */
+
+
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header {
+        flex-wrap: wrap;
+        padding: 1rem;
+    }
+
+    .title {
+        font-size: 1.2rem;
+        flex-basis: 100%;
+        margin-top: 1rem;
+    }
+
+    .menu-toggle {
+        display: flex;
+        order: 1;
+    }
+
+    .nav-links {
+        display: flex;
+        width: 100%;
+        gap: 0;
+        order: 3;
+        margin-top: 1rem;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        outline: none;
+        width: 100%;
+        text-align: center;
+        font-size: larger;
+    }
+
+    .nav-links li a {
+        display: block;
+        padding: 1rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+}
