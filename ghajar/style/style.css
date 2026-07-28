@@ -1,3 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap');
+
+.vazirmatn {
+    font-family: "Vazirmatn", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+}
 * {
     margin: 0;
     padding: 0;
@@ -24,7 +32,7 @@ body {
 
 .header span {
     color: #fff;
-    font-size: 1rem;
+    font-size: 1.5rem;
     font-weight: bold;
 }
 
@@ -390,6 +398,22 @@ textarea {
     cursor: pointer;
 }
 
+/* Footer */
+.footer-section{
+    display: flex;
+    justify-content: space-between;
+    padding: 3rem 2rem;
+    background-color: #000034;
+    color: white;
+}
+
+.footer-section span {
+    padding: 1rem;
+}
+.footer-links span{
+    cursor: pointer;
+}
+
 @media (max-width: 1024px) {
     .table-section {
         overflow-x: scroll;
@@ -406,17 +430,12 @@ textarea {
         padding: 1rem 0.5rem;
     }
 
-    .table-title {
-        font-size: 1rem;
-    }
-
     .header {
         flex-wrap: wrap;
         padding: 1rem;
     }
 
     .title {
-        font-size: 1rem;
         flex-basis: 100%;
         margin-top: 1rem;
     }
@@ -483,5 +502,17 @@ textarea {
 
     .new-doc-boxinside {
         width: 100%;
+    }
+    .footer-section{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer-links{
+        order: 1;
+        padding-bottom: 2rem;
+    }
+    .footer-copyright{
+        order: 2;
     }
 }
