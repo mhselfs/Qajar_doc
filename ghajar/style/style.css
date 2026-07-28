@@ -101,7 +101,7 @@ body {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 2rem;
 }
 
@@ -109,8 +109,8 @@ body {
 .filer-section {
     display: flex;
     flex-direction: column;
-    width: 25%;
-    height:fit-content;
+    width: 40%;
+    height: fit-content;
     background-color: #ffffff;
     border: 1px solid gray;
     border-radius: 0.5rem;
@@ -135,7 +135,7 @@ body {
     gap: 1rem;
 }
 
-.filer-section form label {
+form label {
     font-size: 1.5rem;
     font-weight: bold;
     color: black;
@@ -143,7 +143,7 @@ body {
     display: block;
 }
 
-.filer-section form select {
+form select {
     width: 100%;
     padding: 0.5rem 1rem;
     font-family: inherit;
@@ -154,7 +154,7 @@ body {
     cursor: pointer;
 }
 
-.filer-section form input[type="text"]{
+form input[type="text"] {
     width: 100%;
     padding: 0.5rem 1rem;
     font-size: large;
@@ -175,9 +175,10 @@ body {
 /* Product Section */
 .product-section {
     display: grid;
-    grid-template-columns:repeat(3, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 1.5rem;
-    width: 70%;
+    width: 100%;
+    margin-bottom: 4rem;
 }
 
 .product-card {
@@ -246,21 +247,90 @@ body {
 
 .product-tag {
     font-size: small;
-    padding: 0.3rem 0.6rem;
+    padding: 0.3rem 0.7rem;
     border-radius: 1rem;
     color: white;
 }
 
-/* ===== Responsive Design ===== */
+.right-side {
+    display: inline;
+}
 
-@media (max-width: 768px) {    
+/* table */
+
+.table-section {
+    width: 100%;
+    padding: 2rem;
+    background-color: #ffffff;
+    border: 1px solid gray;
+    border-radius: 1rem;
+    box-shadow: 0 2px 8px #0000000f;
+}
+
+.table-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #b8860b;
+    display: block;
+}
+
+.table-section table {
+    display: block;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-size: large;
+}
+
+.table-section thead {
+    background-color: #000034;
+    color: white;
+}
+
+.table-section thead th {
+    padding: 1rem;
+    text-align: right;
+    border: 1px solid black;
+}
+
+.table-section tbody td {
+    padding: 1rem;
+    width: 25%;
+    table-layout: fixed;
+    text-align: right;
+    border: 1px solid gray;
+}
+
+
+
+@media (max-width: 1024px) {
+    .table-section {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .table-section table {
+        font-size: 1rem;
+    }
+
+    .table-section thead th,
+    .table-section tbody td {
+        padding: 1rem 0.5rem;
+    }
+
+    .table-title {
+        font-size: 1rem;
+    }
+
     .header {
         flex-wrap: wrap;
         padding: 1rem;
     }
 
     .title {
-        font-size: 1.2rem;
+        font-size: 1rem;
         flex-basis: 100%;
         margin-top: 1rem;
     }
@@ -274,7 +344,6 @@ body {
         display: flex;
         width: 100%;
         gap: 0;
-        order: 3;
         margin-top: 1rem;
     }
 
@@ -292,20 +361,15 @@ body {
     .nav-links li a {
         display: block;
         padding: 1rem;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    .product-section {
-        width: 100%;
-        grid-template-columns: 1fr;
+        border-bottom: 1px solid #ffffff1a;
     }
 
     .body-section {
+        width: 95%;
         padding: 1rem;
     }
 
     .filer-section {
-        display: none;
         width: 100%;
     }
 
