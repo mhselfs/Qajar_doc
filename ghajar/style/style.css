@@ -304,6 +304,12 @@ form input[type="text"] {
     border: 1px solid gray;
 }
 
+.table-section tbody tr:hover {
+    background-color: rgba(128, 128, 128, 0.164);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    cursor: pointer;
+}
+
 /* add doc */
 
 .new-doc-section {
@@ -375,7 +381,7 @@ textarea {
 }
 
 .new-doc-submit {
-    margin-right:1rem ;
+    margin-right: 1rem;
     width: fit-content;
     padding: 0.5rem 1rem;
     border-radius: 1rem;
@@ -386,8 +392,9 @@ textarea {
 
 @media (max-width: 1024px) {
     .table-section {
+        overflow-x: scroll;
         width: 100%;
-        padding: 1rem;
+        padding: 2rem;
     }
 
     .table-section table {
@@ -444,11 +451,20 @@ textarea {
     }
 
     .body-section {
+        margin-top: 0;
         width: 95%;
         padding: 1rem;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .product-section {
+        padding-top: 5rem;
+        grid-template-columns: repeat(1, 1fr)
     }
 
     .filer-section {
+        position: relative;
         width: 100%;
     }
 
@@ -458,5 +474,14 @@ textarea {
 
     .product-image {
         height: 180px;
+    }
+
+    .new-doc-div {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .new-doc-boxinside {
+        width: 100%;
     }
 }
