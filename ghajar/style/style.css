@@ -136,7 +136,7 @@ body {
 }
 
 form label {
-    font-size: 1.5rem;
+    font-size: 1rem;
     font-weight: bold;
     color: black;
     margin-bottom: 0.0rem;
@@ -145,10 +145,10 @@ form label {
 
 form select {
     width: 100%;
-    padding: 0.5rem 1rem;
+    padding: 0.75rem 1rem;
     font-family: inherit;
     background-color: white;
-    border: 1px solid gray;
+    border: 1px solid rgba(128, 128, 128, 0.444);
     border-radius: 0.5rem;
     outline: none;
     cursor: pointer;
@@ -261,7 +261,8 @@ form input[type="text"] {
 .table-section {
     width: 100%;
     padding: 2rem;
-    background-color: #ffffff;
+    padding: 2rem;
+    background-color: white;
     border: 1px solid gray;
     border-radius: 1rem;
     box-shadow: 0 2px 8px #0000000f;
@@ -303,7 +304,85 @@ form input[type="text"] {
     border: 1px solid gray;
 }
 
+/* add doc */
 
+.new-doc-section {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #00000014;
+    margin: 4rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.new-doc-title {
+    margin-bottom: 0.5rem;
+    font-size: large;
+}
+
+.new-doc-line {
+    border: none;
+    border-top: 1px solid gray;
+    height: 16px;
+}
+
+.new-doc-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.new-doc-div {
+    display: flex;
+    padding-top: 1rem;
+    justify-content: space-between;
+}
+
+.new-doc-boxinside {
+    width: 50%;
+    margin-left: 2rem;
+}
+
+.new-doc-div input {
+    margin-right: 1rem;
+}
+
+.new-doc-div label {
+    margin-right: 2rem;
+    font-size: 1rem;
+}
+
+.new-doc-section {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.new-doc-boxinside select {
+    margin-right: 1rem;
+}
+
+.new-doc-textarea {
+    margin-right: 1rem;
+}
+
+textarea {
+    width: 100%;
+    height: 50px;
+    resize: none;
+}
+
+.new-doc-submit {
+    margin-right:1rem ;
+    width: fit-content;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
 
 @media (max-width: 1024px) {
     .table-section {

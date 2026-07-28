@@ -35,9 +35,9 @@
         <div class="filer-section">
             <h2 class="filter-title">جستجوی و فیلتر</h2>
 
-            <form action="">
-                <label for="text">جست‌جو سریع</label>
-                <input type="text" placeholder="شماره، عنوان، پروژه">
+            <form action="" class="filter-form">
+                <label for="search">جست‌جو سریع</label>
+                <input type="text" id="search" placeholder="شماره، عنوان، پروژه">
                 <label for="select" ‍>دوره زمانی</label>
                 <select>
                     <option value="option1">یک ماهه</option>
@@ -227,35 +227,43 @@
     <!-- add new doc -->
     <section class="new-doc-section">
         <h2 class="new-doc-title">ثبت عنوان جدید</h2>
-        <form action="">
-            <div class="new-doc-first-section">
-                <label for="input" >عنوان سند</label>
-                <input type="text" placeholder="">
-
-                <label for="input">شماره ثبت</label>
-                <input type="text">
+        <hr class="new-doc-line">
+        <form class="new-doc-form" action="">
+            <div class="new-doc-div">
+                <div class="new-doc-boxinside">
+                    <label for="input">عنوان سند</label>
+                    <input type="text" placeholder="مثال فرمان انتصاب">
+                </div>
+                <div class="new-doc-boxinside">
+                    <label for="flkdln">شماره ثبت</label>
+                    <input type="text" id="flkdln" placeholder="مثال: ق-۱۳۴۳">
+                </div>
             </div>
-            <div class="new-doc-secenand-section">
-                <input type="text" placeholder="شماره، عنوان، پروژه">
-                <label for="select" ‍>دوره زمانی</label>
-                <select>
-                    <option value="option1">فتحعلی شاها</option>
-                    <option value="option2">محمدخان</option>
-                    <option value="option3">دیگر سلطنت‌ها</option>
-                </select>
-
-                <label for="select">جنس سند</label>
-                <select>
-                    <option value="option1">مکتوب</option>
-                    <option value="option2">تصویری</option>
-                    <option value="option3">صوتی</option>
-                    <option value="option3">همه</option>
-                </select>
+            <div class="new-doc-div">
+                <div class="new-doc-boxinside">
+                    <label for="select" ‍>دوره زمانی</label>
+                    <select>
+                        <option value="option1">فتحعلی شاها</option>
+                        <option value="option2">محمدخان</option>
+                        <option value="option3">دیگر سلطنت‌ها</option>
+                    </select>
+                </div>
+                <div class="new-doc-boxinside">
+                    <label for="select">جنس سند</label>
+                    <select>
+                        <option value="option1">مکتوب</option>
+                        <option value="option2">تصویری</option>
+                        <option value="option3">صوتی</option>
+                        <option value="option3">همه</option>
+                    </select>
+                </div>
             </div>
 
-            <label for="input">وضعیت حفاظتی</label>
-            <textarea name="" id="" cols="30" rows="1" placeholder="مشخصات فیزیکی و..."></textarea>
-            <button type="submit">ثبت سند</button>
+            <div class="new-doc-textarea">
+            <label for="det">وضعیت حفاظتی</label>
+            <textarea name="" id="det" placeholder="مشخصات فیزیکی و..."></textarea>
+            </div>
+            <button class="new-doc-submit" type="submit">ثبت سند</button>
         </form>
     </section>
 </body>
