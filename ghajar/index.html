@@ -12,7 +12,14 @@
 <body dir="rtl">
     <nav class="header">
         <h1 class="title"><span class="span">سامانه</span> مستندسازی قاجار</h1>
-        <ul class="nav-links">
+        <button class="menu-toggle" id="menuToggle" aria-label="باز و بسته کردن منو" aria-expanded="false"
+            aria-controls="navLinks">
+            <span> </span>
+            <span> </span>
+            <span> </span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
             <li><a href="#">نسخ خطی</a> </li>
             <li><a href="#">عکس‌ها</a> </li>
             <li><a href="#">نقشه‌ها</a> </li>
@@ -36,23 +43,24 @@
         <div class="filer-section">
             <h2 class="filter-title">جستجوی و فیلتر</h2>
 
-            <form action="" class="filter-form">
+            <form class="filter-form" onsubmit="return false;">
                 <label for="search">جست‌جو سریع</label>
-                <input type="text" id="search" placeholder="شماره، عنوان، پروژه">
-                <label for="select" ‍>دوره زمانی</label>
-                <select>
-                    <option value="option1">یک ماهه</option>
-                    <option value="option2">سه ماهه</option>
-                    <option value="option3">چند ماهه</option>
-                    <option value="option3">همه</option>
+                <input type="text" id="search" placeholder="شماره، عنوان، توضیح…">
+
+                <label for="period">دوره زمانی</label>
+                <select id="period">
+                    <option value="all">همه</option>
+                    <option value="فتحعلی شاه">فتحعلی شاه</option>
+                    <option value="ناصرالدین شاه">ناصرالدین شاه</option>
+                    <option value="محمد شاه">محمد شاه</option>
                 </select>
 
-                <label for="select">جنس سند</label>
-                <select>
-                    <option value="option1">مکتوب</option>
-                    <option value="option2">تصویری</option>
-                    <option value="option3">صوتی</option>
-                    <option value="option3">همه</option>
+                <label for="material">جنس سند</label>
+                <select id="material">
+                    <option value="all">همه</option>
+                    <option value="کاغذ">مکتوب (کاغذ)</option>
+                    <option value="پارچه">پارچه</option>
+                    <option value="چرم">چرم</option>
                 </select>
             </form>
         </div>
@@ -60,89 +68,50 @@
         <div class="right-side">
             <!-- product part -->
             <div class="product-section">
-                <!-- cart 1 -->
-                <div class="product-card">
+                <div class="product-card" data-period="فتحعلی شاه" data-material="کاغذ">
                     <img src="./assets/img/Qajar.jpg" alt="فرمان فتحعلی شاه" class="product-image">
                     <div class="product-content">
                         <h3 class="product-title">فرمان فتحعلی شاه</h3>
                         <span class="product-number">شماره ق-۱۳۴۳</span>
                         <p class="product-desc">فرمان مربوط به عزل و نصب وزیر در دوران قاجار و تغییرات اداری مربوط به آن
                         </p>
-                        <div class="product-tags">
-                            <span class="product-tag product-tag-good">وضعیت: خوب</span>
+                        <div class="product-tags"><span class="product-tag product-tag-good">وضعیت: خوب</span></div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-period="ناصرالدین شاه" data-material="کاغذ">
+                    <img src="./assets/img/Qajar.jpg" alt="انتصاب" class="product-image">
+                    <div class="product-content">
+                        <h3 class="product-title">انتصاب</h3>
+                        <span class="product-number">شماره ق-۱۳۴۴</span>
+                        <p class="product-desc">فرمان مربوط به عزل و نصب وزیر در دوران قاجار و تغییرات اداری مربوط به آن
+                        </p>
+                        <div class="product-tags"><span class="product-tag product-tag-not-bad">لبه‌ها فرسوده</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- cart 2 -->
-                <div class="product-card">
-                    <img src="./assets/img/Qajar.jpg" alt="فرمان فتحعلی شاه" class="product-image">
+                <div class="product-card" data-period="محمد شاه" data-material="پارچه">
+                    <img src="./assets/img/Qajar.jpg" alt="عظل" class="product-image">
                     <div class="product-content">
-                        <h3 class="product-title">فرمان فتحعلی شاه</h3>
-                        <span class="product-number">شماره ق-۱۳۴۳</span>
+                        <h3 class="product-title">عظل</h3>
+                        <span class="product-number">شماره ق-۱۳۴۵</span>
                         <p class="product-desc">فرمان مربوط به عزل و نصب وزیر در دوران قاجار و تغییرات اداری مربوط به آن
                         </p>
-                        <div class="product-tags">
-                            <span class="product-tag product-tag-not-bad">لبه‌ها فرسوده</span>
-                        </div>
+                        <div class="product-tags"><span class="product-tag product-tag-bad">آسیب دیده</span></div>
                     </div>
                 </div>
 
-                <!-- cart 4 -->
-                <div class="product-card">
-                    <img src="./assets/img/Qajar.jpg" alt="فرمان فتحعلی شاه" class="product-image">
+                <div class="product-card" data-period="فتحعلی شاه" data-material="چرم">
+                    <img src="./assets/img/Qajar.jpg" alt="سفر به خارجه" class="product-image">
                     <div class="product-content">
-                        <h3 class="product-title">فرمان فتحعلی شاه</h3>
-                        <span class="product-number">شماره ق-۱۳۴۳</span>
+                        <h3 class="product-title">سفر به خارجه</h3>
+                        <span class="product-number">شماره ق-۱۳۴۶</span>
                         <p class="product-desc">فرمان مربوط به عزل و نصب وزیر در دوران قاجار و تغییرات اداری مربوط به آن
                         </p>
-                        <div class="product-tags">
-                            <span class="product-tag product-tag-bad">آسیب دیده</span>
-                        </div>
+                        <div class="product-tags"><span class="product-tag product-tag-good">وضعیت: خوب</span></div>
                     </div>
                 </div>
-                <!-- cart 1 -->
-                <div class="product-card">
-                    <img src="./assets/img/Qajar.jpg" alt="فرمان فتحعلی شاه" class="product-image">
-                    <div class="product-content">
-                        <h3 class="product-title">فرمان فتحعلی شاه</h3>
-                        <span class="product-number">شماره ق-۱۳۴۳</span>
-                        <p class="product-desc">فرمان مربوط به عزل و نصب وزیر در دوران قاجار و تغییرات اداری مربوط به آن
-                        </p>
-                        <div class="product-tags">
-                            <span class="product-tag-good">وضعیت: خوب</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- cart 2 -->
-                <div class="product-card">
-                    <img src="./assets/img/Qajar.jpg" alt="فرمان فتحعلی شاه" class="product-image">
-                    <div class="product-content">
-                        <h3 class="product-title">فرمان فتحعلی شاه</h3>
-                        <span class="product-number">شماره ق-۱۳۴۳</span>
-                        <p class="product-desc">فرمان مربوط به عزل و نصب وزیر در دوران قاجار و تغییرات اداری مربوط به آن
-                        </p>
-                        <div class="product-tags">
-                            <span class="product-tag product-tag-not-bad">لبه‌ها فرسوده</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- cart 4 -->
-                <div class="product-card">
-                    <img src="./assets/img/Qajar.jpg" alt="فرمان فتحعلی شاه" class="product-image">
-                    <div class="product-content">
-                        <h3 class="product-title">فرمان فتحعلی شاه</h3>
-                        <span class="product-number">شماره ق-۱۳۴۳</span>
-                        <p class="product-desc">فرمان مربوط به عزل و نصب وزیر در دوران قاجار و تغییرات اداری مربوط به آن
-                        </p>
-                        <div class="product-tags">
-                            <span class="product-tag product-tag-bad">آسیب دیده</span>
-                        </div>
-                    </div>
-                </div>
-
             </div>
 
             <!-- Table section -->
@@ -159,35 +128,35 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
+                        <tr data-period="فتحعلی شاه" data-material="کاغذ">
                             <td>شماره ق-۳۴۳۱۲</td>
                             <td>فرمان فتحعلی شاه</td>
                             <td>فتحعلی شاه</td>
                             <td>کاغذ</td>
                             <td>خوب</td>
                         </tr>
-                        <tr>
+                        <tr data-period="ناصرالدین شاه" data-material="پارچه">
                             <td>شماره ق-۳۴۳۱۳</td>
                             <td>نامه وزیر به حاکم</td>
                             <td>ناصرالدین شاه</td>
                             <td>پارچه</td>
                             <td>متوسط</td>
                         </tr>
-                        <tr>
+                        <tr data-period="محمد شاه" data-material="کاغذ">
                             <td>شماره ق-۳۴۳۱۴</td>
                             <td>نقشه باغ سلطنتی</td>
                             <td>محمد شاه</td>
                             <td>کاغذ</td>
                             <td>خوب</td>
                         </tr>
-                        <tr>
+                        <tr data-period="فتحعلی شاه" data-material="چرم">
                             <td>شماره ق-۳۴۳۱۵</td>
                             <td>سند واگذاری زمین</td>
                             <td>فتحعلی شاه</td>
                             <td>چرم</td>
                             <td>ضعیف</td>
                         </tr>
-                        <tr>
+                        <tr data-period="ناصرالدین شاه" data-material="کاغذ">
                             <td>شماره ق-۳۴۳۱۶</td>
                             <td>حکم سلطنتی اعطای نشان</td>
                             <td>ناصرالدین شاه</td>
@@ -204,41 +173,40 @@
     <section class="new-doc-section">
         <h2 class="new-doc-title">ثبت عنوان جدید</h2>
         <hr class="new-doc-line">
-        <form class="new-doc-form" action="">
-        <form class="new-doc-form" action="">
+        <!-- ✚ REMOVED the duplicate nested <form> and added proper IDs -->
+        <form class="new-doc-form" id="newDocForm">
             <div class="new-doc-div">
                 <div class="new-doc-boxinside">
-                    <label for="input">عنوان سند</label>
-                    <input type="text" placeholder="مثال فرمان انتصاب">
+                    <label for="newTitle">عنوان سند</label>
+                    <input type="text" id="newTitle" placeholder="مثال فرمان انتصاب" required>
                 </div>
                 <div class="new-doc-boxinside">
-                    <label for="flkdln">شماره ثبت</label>
-                    <input type="text" id="flkdln" placeholder="مثال: ق-۱۳۴۳">
+                    <label for="newNumber">شماره ثبت</label>
+                    <input type="text" id="newNumber" placeholder="مثال: ق-۱۳۴۳" required>
                 </div>
             </div>
             <div class="new-doc-div">
                 <div class="new-doc-boxinside">
-                    <label for="select" ‍>دوره زمانی</label>
-                    <select>
-                        <option value="option1">فتحعلی شاها</option>
-                        <option value="option2">محمدخان</option>
-                        <option value="option3">دیگر سلطنت‌ها</option>
+                    <label for="newPeriod">دوره زمانی</label>
+                    <select id="newPeriod" required>
+                        <option value="فتحعلی شاه">فتحعلی شاه</option>
+                        <option value="محمد شاه">محمد شاه</option>
+                        <option value="ناصرالدین شاه">ناصرالدین شاه</option>
+                        <option value="دیگر سلطنت‌ها">دیگر سلطنت‌ها</option>
                     </select>
                 </div>
                 <div class="new-doc-boxinside">
-                    <label for="select">جنس سند</label>
-                    <select>
-                        <option value="option1">مکتوب</option>
-                        <option value="option2">تصویری</option>
-                        <option value="option3">صوتی</option>
-                        <option value="option3">همه</option>
+                    <label for="newMaterial">جنس سند</label>
+                    <select id="newMaterial" required>
+                        <option value="کاغذ">مکتوب (کاغذ)</option>
+                        <option value="پارچه">پارچه</option>
+                        <option value="چرم">چرم</option>
                     </select>
                 </div>
             </div>
-
             <div class="new-doc-textarea">
-                <label for="det">وضعیت حفاظتی</label>
-                <textarea name="" id="det" placeholder="مشخصات فیزیکی و..."></textarea>
+                <label for="newCondition">وضعیت حفاظتی</label>
+                <textarea id="newCondition" placeholder="مشخصات فیزیکی و..."></textarea>
             </div>
             <button class="new-doc-submit" type="submit">ثبت سند</button>
         </form>
@@ -253,6 +221,8 @@
             <span>درحال توسعه ورژن ۲</span>
         </div>
     </footer>
+
+    <script src="./index.js"></script>
 </body>
 
 </html>
